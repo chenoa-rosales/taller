@@ -1,7 +1,6 @@
 # HU-02 · Cancelar una reserva
 
-Como estudiante quiero cancelar una reserva de laboratorio para liberar el espacio cuando ya no lo necesite.
-
+Como estudiante, quiero cancelar una reserva vigente, para liberar el laboratorio cuando ya no lo necesite.
 
 ## Criterios de aceptación
 
